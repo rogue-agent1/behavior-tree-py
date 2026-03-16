@@ -1,0 +1,1 @@
+# behavior-tree-py\n\nZero-dependency Python CLI.\n\n```bash\npython3 behavior_tree.py\n```\n
